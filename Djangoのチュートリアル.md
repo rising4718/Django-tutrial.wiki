@@ -28,7 +28,7 @@ project-name\Scripts\activate.bat
 ```
 例　myblogという仮想環境をアクティベートするなら
 ```
-myblog\Scripts\activate.bat
+python-blog\Scripts\activate.bat
 ```
 
 
