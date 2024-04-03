@@ -3,8 +3,5 @@
 
 ```
 py --version
-
 ```
-
-`py --version`
 
