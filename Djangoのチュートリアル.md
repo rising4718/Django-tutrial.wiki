@@ -16,7 +16,12 @@ mkdir myblog
 ```
 cd myblog
 ```
-### 仮想環境をアクティベート
+.仮想環境構築
+```
+py -m venv python-blog
+```
+
+## 仮想環境をアクティベート
 ```
 project-name\Scripts\activate.bat
 ```
