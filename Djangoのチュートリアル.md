@@ -16,7 +16,8 @@ mkdir myblog
 ```
 cd myblog
 ```
-.仮想環境構築
+・仮想環境構築
+※python-blogの部分が任意のプロジェクト名
 ```
 py -m venv python-blog
 ```
