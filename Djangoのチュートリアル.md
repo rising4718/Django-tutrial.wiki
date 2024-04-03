@@ -6,7 +6,7 @@
 py --version
 ```
 
-## 作業フォルダに移動して仮想環境構築
+## ▶作業フォルダに移動して仮想環境構築
 
 ```
 project-name\Scripts\activate.bat
