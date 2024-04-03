@@ -34,6 +34,10 @@ python-blog\Scripts\activate.bat
 ```
 (python-blog) C:\Users\rise1\Desktop\dev>
 ```
+## ▶仮想環境にDjangoをインストール
+```
+py -m pip install Django
+```
 
 
 
