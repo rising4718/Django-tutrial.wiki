@@ -26,7 +26,7 @@ py -m venv python-blog
 ```
 project-name\Scripts\activate.bat
 ```
-例　myblogという仮想環境をアクティベートするなら
+例　python-blogという仮想環境をアクティベートするなら
 ```
 python-blog\Scripts\activate.bat
 ```
