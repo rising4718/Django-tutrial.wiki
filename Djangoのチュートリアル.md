@@ -8,10 +8,14 @@ py --version
 
 ## ▶作業フォルダに移動して仮想環境構築
 
+入力```
+mkdir myblog
+```
+### 仮想環境をアクティベート
 ```
 project-name\Scripts\activate.bat
 ```
-例　myblogという仮想環境を構築するなら
+例　myblogという仮想環境をアクティベートするなら
 ```
 myblog\Scripts\activate.bat
 ```
