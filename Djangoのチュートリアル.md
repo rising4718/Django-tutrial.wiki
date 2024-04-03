@@ -12,6 +12,10 @@ py --version
 ```
 mkdir myblog
 ```
+・ディレクトリ移動
+```
+cd myblog
+```
 ### 仮想環境をアクティベート
 ```
 project-name\Scripts\activate.bat
