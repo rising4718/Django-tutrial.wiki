@@ -30,6 +30,10 @@ project-name\Scripts\activate.bat
 ```
 python-blog\Scripts\activate.bat
 ```
+無事アクティベート出来たら以下の表示に切り替わる
+```
+(python-blog) C:\Users\rise1\Desktop\dev>
+```
 
 
 
